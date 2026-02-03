@@ -23,6 +23,8 @@ function MovieCard({movie}) {
         <div className="movie-info">
             <h3>{movie.title}</h3>
             <p>{movie.release_date?.split("-")[0]}</p>
+            <p>{Number(movie.vote_average).toFixed(1)}</p>
+
         </div>
     </div>
 }
